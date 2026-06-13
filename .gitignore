@@ -1,0 +1,36 @@
+# 系统临时文件
+Thumbs.db
+.DS_Store
+
+# Keil / MDK 编译中间文件
+*.o
+*.d
+*.crf
+*.lst
+*.lnp
+*.map
+*.axf
+*.htm
+*.build_log.htm
+*.dep
+*.sct
+
+# Keil / 调试器本机配置
+*.uvoptx
+*.uvguix.*
+JLinkLog.txt
+JLinkSettings.ini
+
+# 本地演示视频不公开
+6.作品使用讲解视频/
+
+# 蓝牙助手安装包不作为开源源码发布
+*.apk
+
+# 未被当前 Keil 工程引用的 CMSIS 大包
+1.程序源文件/Drivers/CMSIS/DSP/
+1.程序源文件/Drivers/CMSIS/NN/
+1.程序源文件/Drivers/CMSIS/RTOS/
+1.程序源文件/Drivers/CMSIS/RTOS2/
+1.程序源文件/Drivers/CMSIS/Lib/
+1.程序源文件/Drivers/CMSIS/docs/

@@ -1,0 +1,22 @@
+# 文本文件统一按 Git 默认文本处理
+*.c text
+*.h text
+*.s text
+*.ioc text
+*.uvprojx text
+*.md text
+*.txt text
+*.gitignore text
+
+# 资料和生成物按二进制处理，避免换行符转换破坏文件
+*.pdf binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.xlsx binary
+*.epro2 binary
+*.hex binary
+*.dbgconf binary
+*.apk binary
+*.lib binary
+*.a binary
